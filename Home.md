@@ -1,1 +1,1 @@
-Welcome to the TA-rirstats wiki!
+[Installation Instructions](https://github.com/thatfrankwayne/TA-rirstats/wiki/Installation-Instructions)
